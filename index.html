@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <p>abhii_crux</p>
+        <div class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contactme">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <hr>
+    <section id="home">
+        <div class="home-flex">
+            <div id="category-buttons">
+                <button onclick="showCategory('internships')">Internships</button>
+                <button onclick="showCategory('hackthons')">Hackthons</button>
+                <button onclick="showCategory('certifications')">Certifications</button>
+                <button onclick="showCategory('projects')">Projects</button>
+                <button onclick="showCategory('hostingsites')">Hosting Sites</button>
+            </div>
+        </div>
+        <div id="category-content" style="display:none;">
+            <button id="back-btn" onclick="showCategories()" style="margin-bottom:18px;">← Back</button>
+            <ul id="internships-list" class="category-list" style="display:none;">
+                <li><a href="https://internship.aicte-india.org/" target="_blank">Aicte</a></li>
+                <li><a href="https://www.eventbeep.com/" target="_blank">Beep</a></li>
+                <li><a href="https://cuvette.tech/app/student/" target="_blank">Cuvette</a></li>
+                <li><a href="https://www.internshala.com/" target="_blank">Internshala</a></li>
+                <li><a href="https://www.letsintern.com/" target="_blank">LetsIntern</a></li>
+                <li><a href="https://www.glassdoor.co.in/Job/internship-jobs-SRCH_KO0,10.htm" target="_blank">Glassdoor Internships</a></li>    
+                <li><a href="https://www.linkedin.com/jobs/internships/" target="_blank">LinkedIn Internships</a></li>
+            </ul>
+            <ul id="hackthons-list" class="category-list" style="display:none;">
+                <li><a href="https://www.hackerearth.com/challenges/" target="_blank">HackerEarth Hackathons</a></li>
+                <li><a href="https://taikai.network/" target="_blank">Taikai Network</a></li>
+                <li><a href="https://lablab.ai/event" target="_blank">lablab</a></li>
+                <li><a href="https://hack2skill.com/" target="_blank">Hack2skill</a></li>
+                <li><a href="https://devpost.com/hackathons" target="_blank">Devpost</a></li>
+            </ul>
+            <ul id="certifications-list" class="category-list" style="display:none;">
+                <li><a href="https://www.coursera.org/" target="_blank">Coursera</a></li>
+                <li><a href="https://www.udemy.com/" target="_blank">Udemy</a></li>
+                <li><a href="https://www.edx.org/" target="_blank">edX</a></li>
+                <li><a href="https://www.linkedin.com/learning/" target="_blank">LinkedIn Learning</a></li>
+                <li><a href="https://www.pluralsight.com/" target="_blank">Pluralsight</a></li>
+                <li><a href="https://www.skillshare.com/" target="_blank">Skillshare</a></li>
+                <li><a href="https://www.udacity.com/" target="_blank">Udacity</a></li>
+                <li><a href="https://www.futurelearn.com/" target="_blank">FutureLearn</a></li>
+                <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+                <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a></li>
+                <li><a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a></li>
+                <li><a href="https://www.microsoft.com/en-us/learning/certifications.aspx" target="_blank">Microsoft Certifications</a></li>
+                <li><a href="https://aws.amazon.com/certification/" target="_blank">AWS Certifications</a></li>
+                <li><a href="https://www.google.com/landing/certifications/" target="_blank">Google Certifications</a></li>
+                <li><a href="https://www.ibm.com/certify/" target="_blank">IBM Certifications</a></li>
+                <li><a href="https://www.oracle.com/education/certification/" target="_blank">Oracle Certifications</a></li>
+                <li><a href="https://www.sas.com/en_us/certification.html" target="_blank">SAS Certifications</a></li>
+                <li><a href="https://www.adobe.com/certification.html" target="_blank">Adobe Certifications</a></li>
+                <li><a href="https://www.salesforce.com/certification/" target="_blank">Salesforce Certifications</a></li>
+                <li><a href="https://www.pmi.org/certifications" target="_blank">PMI Certifications</a></li>
+                <li><a href="https://www.isc2.org/Certifications" target="_blank">ISC2 Certifications</a></li>
+                <li><a href="https://www.cisco.com/c/en/us/training-events/training-certifications/certifications.html" target="_blank">Cisco Certifications</a></li>
+                <li><a href="https://www.compTIA.org/certifications" target="_blank">CompTIA Certifications</a></li>
+            </ul>
+            <ul id="projects-list" class="category-list" style="display:none;">
+                <li><a href="https://github.com/The-Cool-Coders/Project-Ideas-And-Resources" target="_blank">GitHub</a></li>
+            </ul>
+            <ul id="hostingsites-list" class="category-list" style="display:none;">
+                <li><a href="https://vercel.com/" target="_blank">Vercel</a></li>
+                <li><a href="https://www.infinityfree.com/" target="_blank">Infinityfree</a></li>
+                <li><a href="https://netlify.com/" target="_blank">Netlify</a></li>
+                <li><a href="https://sevalla.com/" target="_blank">Sevalla</a></li>
+                <li><a href="https://pages.github.com/" target="_blank">GitHub Pages</a></li>
+                <li><a href="https://render.com/" target="_blank">Render</a></li>
+                <li><a href="https://www.firebase.com/" target="_blank">Firebase</a></li>
+                <li><a href="https://www.azure.com/" target="_blank">Microsoft Azure</a></li>
+                <li><a href="https://www.googlecloud.com/" target="_blank">Google Cloud Platform</a></li>
+                <li><a href="https://www.odoo.com/" target="_blank">Oddo</a></li>
+            </ul>
+        </div>
+    </section>
+    <section id="contactme"> 
+        <div class="email-container">
+            <h2>Send Email</h2>
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="senderEmail" placeholder="Your Email">
+            <textarea id="emailContent" placeholder="Write your email message here..."></textarea>
+            <button onclick="sendEmail()">Send</button>
+            <div id="status"></div>
+        </div>
+    </section>
+
+    <!-- Social links at the bottom -->
+    <footer class="footer-social">
+        <a href="https://www.linkedin.com/in/your-linkedin-abhinay-kokkula" target="_blank" class="social-link linkedin">LinkedIn</a>
+        <a href="https://www.instagram.com/your-instagram-username" target="_blank" class="social-link instagram">Instagram</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+</body>
+</html>
